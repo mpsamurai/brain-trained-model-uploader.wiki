@@ -17,4 +17,5 @@ Brain モジュールによって構築された学習済みモデルを Raspber
 * 下記3つの状態の遷移を Redis に publish する機能
   * アップロード可
   * アップロード不可
-* Docker (Gunicorn + Flask) の構成で公開
+* Docker (Gunicorn + Flask) の構成で Raspberry Pi 上に公開
+  * Dockerfile の作成
