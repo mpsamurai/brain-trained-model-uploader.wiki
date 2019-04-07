@@ -7,6 +7,7 @@ Brain モジュールによって構築された学習済みモデルを Raspber
 * HTTP 経由で zip 形式で圧縮したモデルと関連ファイルをアップロードできる機能
   * Flask を用いた REST API エンドポイントの開発
     * zip のアップロード: POST /api/models
+    * レスポンスは JSON
   * Docker (Gunicorn + Flask) の構成で公開
 * HTTP 経由でアップロードされた zip 形式のモデルとモデル関連ファイルを所定の場所に解答する機能
   * 解凍場所を設定ファイルから読み込む機能
